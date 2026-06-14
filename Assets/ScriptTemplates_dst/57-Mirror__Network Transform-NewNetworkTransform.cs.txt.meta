@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 678269e121b515a4cb43fb466687f149
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 129321
+  packageName: Mirror
+  packageVersion: 96.0.1
+  assetPath: Assets/Mirror/ScriptTemplates/57-Mirror__Network Transform-NewNetworkTransform.cs.txt
+  uploadId: 736421

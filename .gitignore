@@ -1,0 +1,41 @@
+ty generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+/[Mm]emoryCaptures/
+
+# Auto-generated project files (Visual Studio, Rider, etc.)
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.slnx.private.*
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash reports and logs
+sysinfo.txt
+UpgradeLog.htm
+
+# Editor / Local workspace folders
+.vscode/
+.claude/
+.idea/
